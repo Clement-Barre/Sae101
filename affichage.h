@@ -1,10 +1,8 @@
 #ifndef AFFICHAGE_H
 #define AFFICHAGE_H
 
-class affichage
-{
-public:
-    affichage();
-};
+void couleur (const unsigned & coul);
+
+void clearScreen ();
 
 #endif // AFFICHAGE_H

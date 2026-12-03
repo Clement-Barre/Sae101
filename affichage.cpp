@@ -1,3 +1,9 @@
-#include "affichage.h"
+#include <affichage.h>
 
-affichage::affichage() {}
+void couleur (const unsigned & coul) {
+    cout << "\033[" << coul << "m";
+}
+
+void clearScreen () {
+    cout << "\033[H\033[2J";
+}
