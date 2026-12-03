@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['labyrinthe_0',['labyrinthe',['../classlabyrinthe.html',1,'']]]
+  ['position_0',['position',['../structposition.html',1,'']]]
 ];

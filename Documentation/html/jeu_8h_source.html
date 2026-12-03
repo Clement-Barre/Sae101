@@ -80,18 +80,17 @@ $(document).ready(function() { init_codefold(0); });
 <div class="contents">
 <a href="jeu_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef JEU_H</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define JEU_H</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="foldopen" id="foldopen00004" data-start="{" data-end="};">
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno"><a class="line" href="classjeu.html">    4</a></span><span class="keyword">class </span><a class="code hl_class" href="classjeu.html">jeu</a></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span>{</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classjeu.html#a38513a7bfd0a7ea4e3a5612da2856016">    7</a></span>    <a class="code hl_function" href="classjeu.html#a38513a7bfd0a7ea4e3a5612da2856016">jeu</a>();</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>};</div>
-</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#endif </span><span class="comment">// JEU_H</span></div>
-<div class="ttc" id="aclassjeu_html"><div class="ttname"><a href="classjeu.html">jeu</a></div><div class="ttdef"><b>Definition</b> jeu.h:5</div></div>
-<div class="ttc" id="aclassjeu_html_a38513a7bfd0a7ea4e3a5612da2856016"><div class="ttname"><a href="classjeu.html#a38513a7bfd0a7ea4e3a5612da2856016">jeu::jeu</a></div><div class="ttdeci">jeu()</div></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;<a class="code" href="type_8h.html">type.h</a>&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;<a class="code" href="constantes_8h.html">constantes.h</a>&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keywordtype">void</span> <a class="code hl_function" href="jeu_8h.html#a635d431aab3a1e11f1e1e180da08e3a1">initMat</a> (<a class="code hl_typedef" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp; mat, <span class="keywordtype">unsigned</span> nbligne, <span class="keywordtype">unsigned</span> nbColumn, <a class="code hl_struct" href="structposition.html">position</a> &amp; positionJoueur, <a class="code hl_struct" href="structposition.html">position</a> &amp; posDrapeau);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#endif </span><span class="comment">// JEU_H</span></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="ajeu_8h_html_a635d431aab3a1e11f1e1e180da08e3a1"><div class="ttname"><a href="jeu_8h.html#a635d431aab3a1e11f1e1e180da08e3a1">initMat</a></div><div class="ttdeci">void initMat(matrice2D &amp;mat, unsigned nbligne, unsigned nbColumn, position &amp;positionJoueur, position &amp;posDrapeau)</div><div class="ttdef"><b>Definition</b> jeu.cpp:4</div></div>
+<div class="ttc" id="astructposition_html"><div class="ttname"><a href="structposition.html">position</a></div><div class="ttdef"><b>Definition</b> type.h:6</div></div>
+<div class="ttc" id="atype_8h_html"><div class="ttname"><a href="type_8h.html">type.h</a></div></div>
+<div class="ttc" id="atype_8h_html_ae204457ea87f70dff02fa99855b711ed"><div class="ttname"><a href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a></div><div class="ttdeci">vector&lt; ligne &gt; matrice2D</div><div class="ttdef"><b>Definition</b> type.h:12</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

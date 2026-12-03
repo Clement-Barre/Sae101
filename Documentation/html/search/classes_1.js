@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['jeu_0',['jeu',['../classjeu.html',1,'']]]
+  ['labyrinthe_0',['labyrinthe',['../classlabyrinthe.html',1,'']]]
 ];

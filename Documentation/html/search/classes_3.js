@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['position_0',['position',['../structposition.html',1,'']]]
+  ['scores_0',['scores',['../classscores.html',1,'']]]
 ];
