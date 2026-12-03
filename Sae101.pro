@@ -4,4 +4,18 @@ CONFIG -= app_bundle
 CONFIG -= qt
 
 SOURCES += \
-        main.cpp
+        affichage.cpp \
+        chemin.cpp \
+        jeu.cpp \
+        labyrinthe.cpp \
+        main.cpp \
+        scores.cpp
+
+HEADERS += \
+    affichage.h \
+    chemin.h \
+    constantes.h \
+    jeu.h \
+    labyrinthe.h \
+    scores.h \
+    type.h
