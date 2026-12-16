@@ -52,8 +52,18 @@ OBJECTS_DIR   = ./
 
 ####### Files
 
-SOURCES       = ../../main.cpp 
-OBJECTS       = main.o
+SOURCES       = ../../affichage.cpp \
+		../../chemin.cpp \
+		../../jeu.cpp \
+		../../labyrinthe.cpp \
+		../../main.cpp \
+		../../scores.cpp 
+OBJECTS       = affichage.o \
+		chemin.o \
+		jeu.o \
+		labyrinthe.o \
+		main.o \
+		scores.o
 DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/common/unix.conf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/common/linux.conf \
@@ -270,6 +280,7 @@ DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/qt_config.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/linux-g++/qmake.conf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_post.prf \
+		../../.qmake.stash \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/exclusive_builds.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/toolchain.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/default_pre.prf \
@@ -283,7 +294,18 @@ DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/exceptions.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/yacc.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/lex.prf \
-		../../../../Sae101.pro  ../../main.cpp
+		../../../../Sae101.pro affichage.h \
+		chemin.h \
+		constantes.h \
+		jeu.h \
+		labyrinthe.h \
+		scores.h \
+		type.h ../../affichage.cpp \
+		../../chemin.cpp \
+		../../jeu.cpp \
+		../../labyrinthe.cpp \
+		../../main.cpp \
+		../../scores.cpp
 QMAKE_TARGET  = Sae101
 DESTDIR       = 
 TARGET        = Sae101
@@ -511,6 +533,7 @@ Makefile: ../../Sae101.pro /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/linux-g++/qmake.co
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/qt_config.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/linux-g++/qmake.conf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_post.prf \
+		.qmake.stash \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/exclusive_builds.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/toolchain.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/default_pre.prf \
@@ -742,6 +765,7 @@ Makefile: ../../Sae101.pro /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/linux-g++/qmake.co
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/qt_config.prf:
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/linux-g++/qmake.conf:
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_post.prf:
+.qmake.stash:
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/exclusive_builds.prf:
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/toolchain.prf:
 /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/default_pre.prf:
@@ -799,8 +823,31 @@ compiler_clean:
 
 ####### Compile
 
-main.o: ../../main.cpp 
+affichage.o: ../../affichage.cpp ../../affichage.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o affichage.o ../../affichage.cpp
+
+chemin.o: ../../chemin.cpp ../../chemin.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o chemin.o ../../chemin.cpp
+
+jeu.o: ../../jeu.cpp ../../jeu.h \
+		../../type.h \
+		../../constantes.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o jeu.o ../../jeu.cpp
+
+labyrinthe.o: ../../labyrinthe.cpp ../../labyrinthe.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o labyrinthe.o ../../labyrinthe.cpp
+
+main.o: ../../main.cpp ../../affichage.h \
+		../../chemin.h \
+		../../constantes.h \
+		../../jeu.h \
+		../../type.h \
+		../../labyrinthe.h \
+		../../scores.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o main.o ../../main.cpp
+
+scores.o: ../../scores.cpp ../../scores.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o scores.o ../../scores.cpp
 
 ####### Install
 
