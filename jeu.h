@@ -40,4 +40,7 @@ void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCo
 
 char getch();
 
+void ppal();
+
+
 #endif // JEU_H

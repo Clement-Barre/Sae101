@@ -108,6 +108,7 @@ char getch() {
 }
 
 void ppal(){
+
     matrice2D mat;
     position positionJoueur;
     position posDrapeau;

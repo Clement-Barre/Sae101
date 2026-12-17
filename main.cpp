@@ -5,6 +5,8 @@
 #include <labyrinthe.h>
 #include <scores.h>
 #include <type.h>
+#include <intro.h>
+
 #include <iostream>
 #include <vector>
 
@@ -12,3 +14,7 @@ using namespace std;
 
 
 
+int main() {
+    jouerIntro();
+    ppal();
+}

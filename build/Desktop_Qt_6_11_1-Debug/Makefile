@@ -37,7 +37,7 @@ MOVE          = mv -f
 TAR           = tar -cf
 COMPRESS      = gzip -9f
 DISTNAME      = Sae1011.0.0
-DISTDIR = /amuhome/d26005490/Sae101/build/Desktop_Qt_6_11_1-Debug/.tmp/Sae1011.0.0
+DISTDIR = /amuhome/b26004705/R1.01/Sae101/build/Desktop_Qt_6_11_1-Debug/.tmp/Sae1011.0.0
 LINK          = g++
 LFLAGS        = 
 LIBS          = $(SUBLIBS)    
@@ -54,6 +54,7 @@ OBJECTS_DIR   = ./
 
 SOURCES       = ../../affichage.cpp \
 		../../chemin.cpp \
+		../../intro.cpp \
 		../../jeu.cpp \
 		../../labyrinthe.cpp \
 		../../main.cpp \
@@ -61,6 +62,7 @@ SOURCES       = ../../affichage.cpp \
 		../../temp.cpp 
 OBJECTS       = affichage.o \
 		chemin.o \
+		intro.o \
 		jeu.o \
 		labyrinthe.o \
 		main.o \
@@ -299,11 +301,13 @@ DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		../../../../Sae101.pro affichage.h \
 		chemin.h \
 		constantes.h \
+		intro.h \
 		jeu.h \
 		labyrinthe.h \
 		scores.h \
 		type.h ../../affichage.cpp \
 		../../chemin.cpp \
+		../../intro.cpp \
 		../../jeu.cpp \
 		../../labyrinthe.cpp \
 		../../main.cpp \
@@ -831,6 +835,9 @@ affichage.o: ../../affichage.cpp ../../affichage.h
 
 chemin.o: ../../chemin.cpp ../../chemin.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o chemin.o ../../chemin.cpp
+
+intro.o: ../../intro.cpp ../../intro.h
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o intro.o ../../intro.cpp
 
 jeu.o: ../../jeu.cpp ../../jeu.h \
 		../../type.h \

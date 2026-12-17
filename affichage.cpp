@@ -51,8 +51,3 @@ void afficheMatrice2D(const matrice2D & mat){
     }
     cout << endl;
 }
-
-
-int main(){
-
-}
