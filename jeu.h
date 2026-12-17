@@ -38,5 +38,6 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
 
 void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
 
+char getch();
 
 #endif // JEU_H
