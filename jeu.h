@@ -13,8 +13,25 @@
 
 using namespace std;
 
+/*!
+ * \details Fonction qui vérifie si un élement est dans une grille (matrice ou tableau2D)
+ * \author Alain Casali
+ * \date 03-12-2026
+ * \date 03-12-2026
+ * \bug Aucun
+ */
 
+bool estValide(int ordonnee, int abscisse, unsigned nbLignes, unsigned nbColonnes);
 
+/*!
+ * \details Fonction qui permet de comparer deux type position
+ * \author Alain Casali
+ * \date 03-12-2026
+ * \date 03-12-2026
+ * \bug Aucun
+ */
+
+bool operator ==(const position & p1, const position & p2);
 
 /*!
  * \details Fonction qui initilise une matrice
@@ -30,7 +47,7 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
 /*!
     \details Fonction qui permet de bouger le joueur
     \author Alain Casali
-    \author Mathieu Disier
+    \author Mathieu Diser
     \date 17-12-2026
     \date 17-12-2026
     \bug Aucun
@@ -38,9 +55,32 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
 
 void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
 
+/*!
+    \details Permet de lire directement l'input utilisateur
+    \author Alain Casali
+    \author Mathieu Diser
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
+
 char getch();
 
+<<<<<<< HEAD
 void ppal();
 
 
+=======
+/*!
+    \details Fonction qui permet de lancer le jeu
+    \author Alain Casali
+    \author Mathieu Diser
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
+
+void ppal();
+
+>>>>>>> c6b013722ac6b8ea4a6a331323b76ea956b54d93
 #endif // JEU_H

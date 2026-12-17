@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE QtCreatorProject>
+<<<<<<< HEAD
 <!-- Written by QtCreator 19.0.2, 2026-12-17T16:21:25. -->
+=======
+<!-- Written by QtCreator 19.0.2, 2026-12-17T16:30:15. -->
+>>>>>>> c6b013722ac6b8ea4a6a331323b76ea956b54d93
 <qtcreator>
  <data>
   <variable>EnvironmentId</variable>
