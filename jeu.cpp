@@ -120,6 +120,8 @@ void ppal(){
     cin >> nbligne;
     cout << "Cb de colonnes ?" << endl;
     cin >> nbColumn;
+    if (nbligne%2 == 0) {nbligne += 1;};
+    if (nbColumn%2 == 0) {nbColumn -= 1;};
     cin.ignore();   // enlève le '\n' resté après la saisie du nombre
 
     initMat(mat, nbligne, nbColumn, positionJoueur, posDrapeau);
