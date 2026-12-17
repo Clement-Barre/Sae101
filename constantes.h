@@ -1,8 +1,6 @@
 #ifndef CONSTANTES_H
 #define CONSTANTES_H
 
-#endif // CONSTANTES_H
-
 const unsigned kReset   (0);
 const unsigned kNoir    (30);
 const unsigned kRouge   (31);
@@ -16,3 +14,5 @@ const char kSymboleJoueur1 = 'X';
 const char kSymboleArrivee = 'O';
 const char kVide = ' ';
 const char kMur = '#';
+
+#endif // CONSTANTES_H

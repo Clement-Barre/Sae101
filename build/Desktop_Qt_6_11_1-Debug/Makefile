@@ -37,7 +37,7 @@ MOVE          = mv -f
 TAR           = tar -cf
 COMPRESS      = gzip -9f
 DISTNAME      = Sae1011.0.0
-DISTDIR = /amuhome/b26004705/R1.01/Sae101/build/Desktop_Qt_6_11_1-Debug/.tmp/Sae1011.0.0
+DISTDIR = /amuhome/d26005490/Sae101/build/Desktop_Qt_6_11_1-Debug/.tmp/Sae1011.0.0
 LINK          = g++
 LFLAGS        = 
 LIBS          = $(SUBLIBS)    
@@ -57,13 +57,15 @@ SOURCES       = ../../affichage.cpp \
 		../../jeu.cpp \
 		../../labyrinthe.cpp \
 		../../main.cpp \
-		../../scores.cpp 
+		../../scores.cpp \
+		../../temp.cpp 
 OBJECTS       = affichage.o \
 		chemin.o \
 		jeu.o \
 		labyrinthe.o \
 		main.o \
-		scores.o
+		scores.o \
+		temp.o
 DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/common/unix.conf \
 		/opt/Qt-6.11/6.11.1/gcc_64/mkspecs/common/linux.conf \
@@ -305,7 +307,8 @@ DIST          = /opt/Qt-6.11/6.11.1/gcc_64/mkspecs/features/spec_pre.prf \
 		../../jeu.cpp \
 		../../labyrinthe.cpp \
 		../../main.cpp \
-		../../scores.cpp
+		../../scores.cpp \
+		../../temp.cpp
 QMAKE_TARGET  = Sae101
 DESTDIR       = 
 TARGET        = Sae101
@@ -848,6 +851,9 @@ main.o: ../../main.cpp ../../affichage.h \
 
 scores.o: ../../scores.cpp ../../scores.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o scores.o ../../scores.cpp
+
+temp.o: ../../temp.cpp 
+	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o temp.o ../../temp.cpp
 
 ####### Install
 

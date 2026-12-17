@@ -9,7 +9,8 @@ SOURCES += \
         jeu.cpp \
         labyrinthe.cpp \
         main.cpp \
-        scores.cpp
+        scores.cpp \
+        temp.cpp
 
 HEADERS += \
     affichage.h \
