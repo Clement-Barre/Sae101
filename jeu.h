@@ -66,11 +66,6 @@ void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCo
 
 char getch();
 
-<<<<<<< HEAD
-void ppal();
-
-
-=======
 /*!
     \details Fonction qui permet de lancer le jeu
     \author Alain Casali
@@ -82,5 +77,4 @@ void ppal();
 
 void ppal();
 
->>>>>>> c6b013722ac6b8ea4a6a331323b76ea956b54d93
 #endif // JEU_H
