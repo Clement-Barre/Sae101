@@ -1,5 +1,6 @@
 #include <intro.h>
 #include <jeu.h>
+#include <constantes.h>
 
 #include <iostream>
 #include <vector>
@@ -10,8 +11,6 @@
 
 using namespace std;
 using Lettre = vector<string>;
-
-const vector<Lettre> LOGO = { K, A, M, I, APOSTROPHE, S, ESPACE, L, O, O, K, O, U, T };
 
 void dessiner(size_t n) {
     for (size_t ligne = 0; ligne < LOGO[0].size(); ++ligne) {

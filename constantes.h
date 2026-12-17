@@ -29,13 +29,13 @@ const Lettre K = {
     R"(|_|\_\ )",
 };
 const Lettre A = {
-    R"( ________  )"
-    R"(|     ___| )"
-    R"(|    |___| )"
-    R"(|        | )"
-    R"(|  |--|  | )"
-    R"(|__|  |__| )"
-}
+    R"( ________  )",
+    R"(|     ___| )",
+    R"(|    |___| )",
+    R"(|        | )",
+    R"(|  |--|  | )",
+    R"(|__|  |__| )",
+};
 const Lettre M = {
     R"( __  __  )",
     R"(|  \/  | )",
@@ -108,5 +108,6 @@ const Lettre T = {
     R"(   | |    )",
     R"(   |_|    )",
 };
+const vector<Lettre> LOGO = { K, A, M, I, APOSTROPHE, S, ESPACE, L, O, O, K, O, U, T };
 
 #endif // CONSTANTES_H
