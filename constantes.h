@@ -1,5 +1,10 @@
 #ifndef CONSTANTES_H
 #define CONSTANTES_H
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
 
 const unsigned kReset   (0);
 const unsigned kNoir    (30);

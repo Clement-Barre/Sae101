@@ -1,3 +1,5 @@
 #include "scores.h"
+#include <iostream>
+#include <vector>
 
-scores::scores() {}
+using namespace std;

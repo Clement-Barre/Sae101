@@ -1,3 +1,6 @@
 #include "chemin.h"
+#include <iostream>
+#include <vector>
 
-chemin::chemin() {}
+using namespace std;
+

@@ -2,6 +2,11 @@
 #define JEU_H
 #include <type.h>
 #include <constantes.h>
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
 
 /*!
  * \details Fonction qui initilise une matrice
@@ -13,7 +18,14 @@
  */
 void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & positionJoueur, position & posDrapeau);
 
-
+/*!
+    \details Fonction qui permet de bouger le joueur
+    \author Alain Casali
+    \author Mathieu Disier
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
 void bougeJeton (matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
 
 #endif // JEU_H

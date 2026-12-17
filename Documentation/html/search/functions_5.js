@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['scores_0',['scores',['../classscores.html#aed5cc8483816731a435f69e29d3c4053',1,'scores']]]
+  ['labyrinthe_0',['labyrinthe',['../classlabyrinthe.html#a36807bd81692f4158f0600eed2e8626f',1,'labyrinthe']]]
 ];

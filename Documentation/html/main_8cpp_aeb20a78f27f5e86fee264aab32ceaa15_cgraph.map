@@ -1,0 +1,19 @@
+<map id="ppal" name="ppal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,153,56,179"/>
+<area shape="rect" id="Node000002" href="$affichage_8cpp.html#adcf3828490cdfbb2be2fe9b8cc6ff434" title=" " alt="" coords="104,79,237,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="46,151,103,113,116,107,118,112,105,118,49,155"/>
+<area shape="rect" id="Node000007" href="$jeu_8cpp.html#aa1f59ec06c1b7577e0425753444efe46" title=" " alt="" coords="123,128,218,153"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="56,159,109,149,110,154,57,164"/>
+<area shape="rect" id="Node000008" href="$affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title=" " alt="" coords="121,177,220,203"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="57,168,108,177,107,182,56,173"/>
+<area shape="rect" id="Node000009" href="$jeu_8cpp.html#a635d431aab3a1e11f1e1e180da08e3a1" title=" " alt="" coords="137,227,205,252"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="50,177,105,213,125,222,123,227,103,218,47,181"/>
+<area shape="rect" id="Node000003" href="$affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title=" " alt="" coords="285,5,356,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,76,280,35,282,39,199,81"/>
+<area shape="rect" id="Node000004" href="$constantes_8h.html#a3b7c7201ab4be745110d3efee65bfc86" title=" " alt="" coords="291,55,350,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="237,78,277,71,278,77,238,83"/>
+<area shape="rect" id="Node000005" href="$constantes_8h.html#a48dd28244214718f7e20ef7d4eeb1c4f" title=" " alt="" coords="287,104,354,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="238,100,274,106,273,111,237,105"/>
+<area shape="rect" id="Node000006" href="$constantes_8h.html#a09f6c1f86e524c491f0b16360acdc155" title=" " alt="" coords="285,153,356,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="212,102,239,113,291,143,288,148,236,118,210,106"/>
+</map>

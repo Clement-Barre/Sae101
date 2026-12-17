@@ -1,10 +1,9 @@
 #ifndef SCORES_H
 #define SCORES_H
+#include <iostream>
+#include <vector>
 
-class scores
-{
-public:
-    scores();
-};
+using namespace std;
+
 
 #endif // SCORES_H

@@ -1,3 +1,5 @@
 #include "labyrinthe.h"
+#include <iostream>
+#include <vector>
 
-labyrinthe::labyrinthe() {}
+using namespace std;

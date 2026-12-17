@@ -4,6 +4,7 @@
 
 using namespace std;
 
+
 void couleur (const unsigned & coul) {
     cout << "\033[" << coul << "m" ;
 }

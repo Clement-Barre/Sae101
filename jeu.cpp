@@ -1,4 +1,8 @@
 #include <jeu.h>
+#include <iostream>
+#include <vector>
+
+using namespace std;
 
 
 void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & positionJoueur, position & posDrapeau){

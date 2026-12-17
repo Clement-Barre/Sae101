@@ -1,10 +1,9 @@
 #ifndef LABYRINTHE_H
 #define LABYRINTHE_H
+#include <iostream>
+#include <vector>
 
-class labyrinthe
-{
-public:
-    labyrinthe();
-};
+using namespace std;
+
 
 #endif // LABYRINTHE_H
