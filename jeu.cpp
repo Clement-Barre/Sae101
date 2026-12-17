@@ -70,10 +70,10 @@ void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCo
 
     position cible = pos;
 
-    if (deplacement == 'a' && cible.abscisse > 0) {                      // gauche
+    if (deplacement == 'q' && cible.abscisse > 0) {                      // gauche
         --cible.abscisse;
     }
-    else if (deplacement == 'e' && cible.abscisse < mat[0].size() - 1) { // droite
+    else if (deplacement == 'd' && cible.abscisse < mat[0].size() - 1) { // droite
         ++cible.abscisse;
     }
     else if (deplacement == 'z' && cible.ordonnee > 0) {                 // haut

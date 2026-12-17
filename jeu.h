@@ -13,9 +13,6 @@
 
 using namespace std;
 
-
-
-
 /*!
  * \details Fonction qui initilise une matrice
  * \author Alain Casali
@@ -30,7 +27,7 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
 /*!
     \details Fonction qui permet de bouger le joueur
     \author Alain Casali
-    \author Mathieu Disier
+    \author Mathieu Diser
     \date 17-12-2026
     \date 17-12-2026
     \bug Aucun
@@ -38,6 +35,26 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
 
 void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
 
+/*!
+    \details Permet de lire directement l'input utilisateur
+    \author Alain Casali
+    \author Mathieu Diser
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
+
 char getch();
+
+/*!
+    \details Fonction qui permet de lancer le jeu
+    \author Alain Casali
+    \author Mathieu Diser
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
+
+void ppal();
 
 #endif // JEU_H
