@@ -14,6 +14,26 @@
 using namespace std;
 
 /*!
+ * \details Fonction qui vérifie si un élement est dans une grille (matrice ou tableau2D)
+ * \author Alain Casali
+ * \date 03-12-2026
+ * \date 03-12-2026
+ * \bug Aucun
+ */
+
+bool estValide(int ordonnee, int abscisse, unsigned nbLignes, unsigned nbColonnes);
+
+/*!
+ * \details Fonction qui permet de comparer deux type position
+ * \author Alain Casali
+ * \date 03-12-2026
+ * \date 03-12-2026
+ * \bug Aucun
+ */
+
+bool operator ==(const position & p1, const position & p2);
+
+/*!
  * \details Fonction qui initilise une matrice
  * \author Alain Casali
  * \author Barre Clement
