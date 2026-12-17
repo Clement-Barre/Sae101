@@ -1,27 +1,35 @@
-#include <affichage.h>
+#include "affichage.h"
 #include <iostream>
-
 
 using namespace std;
 
 
 void couleur (const unsigned & coul) {
-    cout << "\033[" << coul << "m" ;
+    cout << "\033[" << coul <<"m";
 }
+
 
 void clearScreen () {
     cout << "\033[H\033[2J";
 }
 
 void afficheMatrice2D(const matrice2D & mat){
-    for(size_t k = 0; k <= mat[0].size()+1; ++k){
-        cout << "-";
+    if(mat.empty()) return;
+    unsigned nbLignes = mat.size();
+    unsigned nbColonnes = mat[0].size();
+    for(unsigned k = 0; k < nbColonnes + 1; ++k){
+        cout << "--";
     }
     cout<< endl;
-    for(size_t i = 0; i < mat.size(); ++i){
+    for(unsigned i = 0; i < nbLignes; ++i){
         cout << "|";
-        for(size_t j = 0; j < mat[i].size(); ++j){
-            if(mat[i][j] == kSymboleJoueur1){
+        for(unsigned j = 0; j < nbColonnes; ++j){
+            if(mat[i][j] == kMur){
+                couleur(kMagenta);
+                cout << mat[i][j];
+                couleur(kReset);
+            }
+            else if(mat[i][j] == kSymboleJoueur1){
                 couleur(kRouge);
                 cout << mat[i][j];
                 couleur(kReset);
@@ -34,11 +42,17 @@ void afficheMatrice2D(const matrice2D & mat){
             else {
                 cout << mat[i][j];
             }
+            cout << ' ';
         }
         cout << "|" << endl;
     }
-    for(size_t y = 0; y <= mat[0].size()+1; ++y){
-        cout << "-";
+    for(unsigned i = 0; i < nbColonnes + 1; ++i){
+        cout << "--";
     }
     cout << endl;
+}
+
+
+int main(){
+
 }

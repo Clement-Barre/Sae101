@@ -1,7 +1,14 @@
 #ifndef AFFICHAGE_H
 #define AFFICHAGE_H
 #include <iostream>
+#include <type.h>
 #include <vector>
+#include <constantes.h>
+#include <stack>
+#include <random>
+#include <algorithm>
+#include <termios.h>
+#include <unistd.h>
 
 using namespace std;
 
@@ -13,7 +20,7 @@ using namespace std;
     \date 17-12-2026
     \bug Aucun
 */
-void couleur (const unsigned & coul);
+void couleur(const unsigned & coul);
 
 /*!
     \details Fonction qui permet de clear l'ecran
@@ -33,6 +40,7 @@ void clearScreen ();
     \date 17-12-2026
     \bug Aucun
 */
+
 void afficheMatrice2D(const matrice2D & mat);
 
 #endif // AFFICHAGE_H

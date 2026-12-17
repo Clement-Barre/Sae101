@@ -17,7 +17,7 @@ const unsigned kCyan    (36);
 
 const char kSymboleJoueur1 = 'X';
 const char kSymboleArrivee = 'O';
-const char kVide = ' ';
-const char kMur = '#';
+const char kVide           = ' ';
+const char kMur            = '#';
 
 #endif // CONSTANTES_H

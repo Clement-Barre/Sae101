@@ -4,8 +4,16 @@
 #include <constantes.h>
 #include <iostream>
 #include <vector>
+#include <random>
+#include <stack>
+#include <algorithm>
+#include <termios.h>
+#include <unistd.h>
+#include <affichage.h>
 
 using namespace std;
+
+
 
 
 /*!
@@ -16,6 +24,7 @@ using namespace std;
  * \date 03-12-2026
  * \bug Aucun
  */
+
 void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & positionJoueur, position & posDrapeau);
 
 /*!
@@ -26,6 +35,8 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
     \date 17-12-2026
     \bug Aucun
 */
-void bougeJeton (matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
+
+void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
+
 
 #endif // JEU_H
