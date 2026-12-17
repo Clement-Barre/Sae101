@@ -77,7 +77,7 @@ const Lettre ESPACE = {
     R"(    )",
 };
 const Lettre L = {
-    R"(| |     )",
+    R"(        )",
     R"(| |     )",
     R"(| |     )",
     R"(| |     )",
@@ -93,7 +93,7 @@ const Lettre O = {
     R"( \____/  )",
 };
 const Lettre U = {
-    R"(| |  | | )",
+    R"(         )",
     R"(| |  | | )",
     R"(| |  | | )",
     R"(| |  | | )",
