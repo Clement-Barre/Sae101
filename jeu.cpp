@@ -62,23 +62,31 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
     }
 }
 
-void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup) {
+char ignoreCaps(char deplacement) {
     if (deplacement >= 'A' && deplacement <= 'Z') {
-        deplacement = deplacement - 'A' + 'a';
+        return static_cast<char>(deplacement - 'A' + 'a');
+    }
+    return deplacement;
+}
+
+void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup) {
+    if (mat.empty() || mat[0].empty()) { // évite un crash si case vide
+        return;
     }
 
+    const char cmd = ignoreCaps(deplacement);
     position cible = pos;
 
-    if (deplacement == 'q' && cible.abscisse > 0) {                      // gauche
+    if (cmd == 'q' && cible.abscisse > 0) {                      // gauche
         --cible.abscisse;
     }
-    else if (deplacement == 'd' && cible.abscisse < mat[0].size() - 1) { // droite
+    else if (cmd == 'd' && cible.abscisse < mat[0].size() - 1) { // droite
         ++cible.abscisse;
     }
-    else if (deplacement == 'z' && cible.ordonnee > 0) {                 // haut
+    else if (cmd == 'z' && cible.ordonnee > 0) {                 // haut
         --cible.ordonnee;
     }
-    else if (deplacement == 's' && cible.ordonnee < mat.size() - 1) {    // bas
+    else if (cmd == 's' && cible.ordonnee < mat.size() - 1) {    // bas
         ++cible.ordonnee;
     }
 
@@ -90,6 +98,7 @@ void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCo
         ++nbCoup;
     }
 }
+
 
 char getch() {
     char buf = 0;

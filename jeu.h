@@ -53,6 +53,17 @@ void initMat (matrice2D & mat, unsigned nbligne, unsigned nbColumn, position & p
     \bug Aucun
 */
 
+char ignoreCaps(char deplacement);
+
+/*!
+    \details Fonction qui permet de bouger le joueur
+    \author Alain Casali
+    \author Mathieu Diser
+    \date 17-12-2026
+    \date 17-12-2026
+    \bug Aucun
+*/
+
 void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup);
 
 /*!
