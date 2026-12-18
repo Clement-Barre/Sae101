@@ -1,0 +1,10 @@
+<map id="getch" name="getch">
+<area shape="rect" id="Node000001" title=" " alt="" coords="241,31,300,56"/>
+<area shape="rect" id="Node000002" href="$intro_8cpp.html#a23e18a0bdfcff2d8d664825ded1258e6" title=" " alt="" coords="108,5,193,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,37,193,30,194,24,228,32"/>
+<area shape="rect" id="Node000004" href="$jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="125,55,176,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="228,54,177,65,176,60,227,49"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,60,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="95,33,61,40,60,35,94,27"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="111,62,59,51,61,46,112,57"/>
+</map>

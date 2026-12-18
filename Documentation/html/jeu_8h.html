@@ -68,33 +68,62 @@ $(function() {
 </div>
 </div>
 
-<div id="nav-path" class="navpath">
-  <ul>
-<li class="navelem"><a class="el" href="dir_9126cbd31688a15df3cd4b1780a49a13.html">amuhome</a></li><li class="navelem"><a class="el" href="dir_a1f4f03951bb77d501d3841c636d7fdd.html">b26004705</a></li><li class="navelem"><a class="el" href="dir_feedd34c7257f524b8b06040ecbe4462.html">R1.01</a></li><li class="navelem"><a class="el" href="dir_56f06b66656520c5de49093afcc179ce.html">Sae101</a></li>  </ul>
-</div>
 </div><!-- top -->
 <div class="header">
   <div class="summary">
 <a href="#func-members">Functions</a>  </div>
-  <div class="headertitle"><div class="title">jeu.h File Reference</div></div>
+  <div class="headertitle"><div class="title">/amuhome/b26004705/R1.01/Sae101/jeu.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="type_8h_source.html">type.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="constantes_8h_source.html">constantes.h</a>&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &lt;random&gt;</code><br />
+<code>#include &lt;stack&gt;</code><br />
+<code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;termios.h&gt;</code><br />
+<code>#include &lt;unistd.h&gt;</code><br />
+<code>#include &lt;<a class="el" href="affichage_8h_source.html">affichage.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for jeu.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="jeu_8h__incl.png" border="0" usemap="#a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8h" alt=""/></div>
 <map name="a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8h" id="a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8h">
-<area shape="rect" title=" " alt="" coords="54,5,222,45"/>
-<area shape="rect" href="type_8h.html" title=" " alt="" coords="53,93,116,119"/>
-<area shape="poly" title=" " alt="" coords="127,47,103,83,98,80,123,44"/>
-<area shape="rect" href="constantes_8h.html" title=" " alt="" coords="140,93,245,119"/>
-<area shape="poly" title=" " alt="" coords="153,44,179,80,175,84,149,47"/>
-<area shape="rect" title=" " alt="" coords="5,167,68,192"/>
-<area shape="poly" title=" " alt="" coords="79,121,54,157,50,154,75,118"/>
-<area shape="rect" title=" " alt="" coords="93,167,173,192"/>
-<area shape="poly" title=" " alt="" coords="95,118,120,154,115,157,90,121"/>
+<area shape="rect" title=" " alt="" coords="318,5,486,45"/>
+<area shape="rect" href="type_8h.html" title=" " alt="" coords="204,167,267,192"/>
+<area shape="poly" title=" " alt="" coords="367,48,332,69,299,95,272,126,251,156,247,153,268,122,295,91,329,65,364,43"/>
+<area shape="rect" title=" " alt="" coords="352,240,415,265"/>
+<area shape="poly" title=" " alt="" coords="487,28,618,42,688,54,753,70,806,91,826,104,841,118,850,135,852,153,846,173,831,194,809,205,771,215,660,232,429,251,428,246,659,226,770,210,808,200,827,190,841,170,847,152,845,136,837,121,823,108,803,96,751,75,687,59,617,47,486,34"/>
+<area shape="rect" title=" " alt="" coords="235,240,315,265"/>
+<area shape="poly" title=" " alt="" coords="318,32,241,42,156,66,115,83,77,106,44,134,16,168,10,181,8,192,10,202,15,210,36,225,67,236,145,247,222,250,222,255,144,252,65,241,33,230,11,214,5,204,3,192,5,179,12,165,40,130,74,102,113,79,154,61,240,37,318,26"/>
+<area shape="rect" href="constantes_8h.html" title=" " alt="" coords="393,167,499,192"/>
+<area shape="poly" title=" " alt="" coords="410,45,442,153,436,154,405,47"/>
+<area shape="rect" title=" " alt="" coords="26,167,98,192"/>
+<area shape="poly" title=" " alt="" coords="351,48,231,96,96,163,94,158,229,91,349,43"/>
+<area shape="rect" title=" " alt="" coords="123,167,180,192"/>
+<area shape="poly" title=" " alt="" coords="363,48,273,96,179,160,176,156,270,91,361,43"/>
+<area shape="rect" title=" " alt="" coords="523,167,609,192"/>
+<area shape="poly" title=" " alt="" coords="424,44,545,155,541,159,421,47"/>
+<area shape="rect" title=" " alt="" coords="633,167,717,192"/>
+<area shape="poly" title=" " alt="" coords="437,43,644,157,641,162,435,48"/>
+<area shape="rect" title=" " alt="" coords="742,167,817,192"/>
+<area shape="poly" title=" " alt="" coords="450,43,739,159,737,164,448,48"/>
+<area shape="rect" href="affichage_8h.html" title=" " alt="" coords="309,93,404,119"/>
+<area shape="poly" title=" " alt="" coords="393,47,373,83,368,80,389,44"/>
+<area shape="poly" title=" " alt="" coords="260,190,348,232,346,236,258,194"/>
+<area shape="poly" title=" " alt="" coords="244,191,265,227,260,229,240,194"/>
+<area shape="poly" title=" " alt="" coords="438,194,405,231,401,228,434,191"/>
+<area shape="poly" title=" " alt="" coords="420,194,317,237,315,232,418,190"/>
+<area shape="poly" title=" " alt="" coords="339,121,268,162,266,157,336,116"/>
+<area shape="poly" title=" " alt="" coords="362,119,381,226,376,227,356,120"/>
+<area shape="poly" title=" " alt="" coords="352,120,291,229,286,227,348,118"/>
+<area shape="poly" title=" " alt="" coords="373,117,422,156,419,160,370,121"/>
+<area shape="poly" title=" " alt="" coords="310,121,112,169,111,164,309,116"/>
+<area shape="poly" title=" " alt="" coords="325,121,194,166,192,161,323,116"/>
+<area shape="poly" title=" " alt="" coords="391,116,520,160,518,165,390,121"/>
+<area shape="poly" title=" " alt="" coords="405,115,621,163,620,168,404,120"/>
+<area shape="poly" title=" " alt="" coords="405,111,546,132,729,164,728,169,546,138,404,117"/>
 </map>
 </div>
 </div><div class="textblock"><div class="dynheader">
@@ -102,11 +131,13 @@ This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
 <div class="center"><img src="jeu_8h__dep__incl.png" border="0" usemap="#a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8hdep" alt=""/></div>
 <map name="a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8hdep" id="a_2amuhome_2b26004705_2R1_801_2Sae101_2jeu_8hdep">
-<area shape="rect" title=" " alt="" coords="104,5,272,45"/>
-<area shape="rect" href="jeu_8cpp.html" title=" " alt="" coords="5,93,173,133"/>
-<area shape="poly" title=" " alt="" coords="158,56,113,95,109,91,154,52"/>
-<area shape="rect" href="main_8cpp.html" title=" " alt="" coords="197,93,376,133"/>
-<area shape="poly" title=" " alt="" coords="222,52,267,91,263,95,218,56"/>
+<area shape="rect" title=" " alt="" coords="205,5,373,45"/>
+<area shape="rect" href="intro_8cpp.html" title=" " alt="" coords="5,93,181,133"/>
+<area shape="poly" title=" " alt="" coords="235,53,137,96,135,91,233,48"/>
+<area shape="rect" href="jeu_8cpp.html" title=" " alt="" coords="205,93,373,133"/>
+<area shape="poly" title=" " alt="" coords="292,59,292,93,287,93,287,59"/>
+<area shape="rect" href="main_8cpp.html" title=" " alt="" coords="397,93,576,133"/>
+<area shape="poly" title=" " alt="" coords="346,48,445,91,442,96,344,53"/>
 </map>
 </div>
 </div>
@@ -114,10 +145,18 @@ This graph shows which files directly or indirectly include this file:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a635d431aab3a1e11f1e1e180da08e3a1" id="r_a635d431aab3a1e11f1e1e180da08e3a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#a635d431aab3a1e11f1e1e180da08e3a1">initMat</a> (<a class="el" href="temp_8cpp.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, unsigned nbligne, unsigned nbColumn, <a class="el" href="structposition.html">position</a> &amp;positionJoueur, <a class="el" href="structposition.html">position</a> &amp;posDrapeau)</td></tr>
+<tr class="memitem:a8c0ba949687656a43b6d9fd130ddbfd8" id="r_a8c0ba949687656a43b6d9fd130ddbfd8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#a8c0ba949687656a43b6d9fd130ddbfd8">estValide</a> (int ordonnee, int abscisse, unsigned nbLignes, unsigned nbColonnes)</td></tr>
+<tr class="separator:a8c0ba949687656a43b6d9fd130ddbfd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f0eff3a4520a4bb6c5f5fa8edf6eccd" id="r_a0f0eff3a4520a4bb6c5f5fa8edf6eccd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#a0f0eff3a4520a4bb6c5f5fa8edf6eccd">operator==</a> (const <a class="el" href="structposition.html">position</a> &amp;p1, const <a class="el" href="structposition.html">position</a> &amp;p2)</td></tr>
+<tr class="separator:a0f0eff3a4520a4bb6c5f5fa8edf6eccd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a635d431aab3a1e11f1e1e180da08e3a1" id="r_a635d431aab3a1e11f1e1e180da08e3a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#a635d431aab3a1e11f1e1e180da08e3a1">initMat</a> (<a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, unsigned nbligne, unsigned nbColumn, <a class="el" href="structposition.html">position</a> &amp;positionJoueur, <a class="el" href="structposition.html">position</a> &amp;posDrapeau)</td></tr>
 <tr class="separator:a635d431aab3a1e11f1e1e180da08e3a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa1f59ec06c1b7577e0425753444efe46" id="r_aa1f59ec06c1b7577e0425753444efe46"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#aa1f59ec06c1b7577e0425753444efe46">bougeJeton</a> (<a class="el" href="temp_8cpp.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, char deplacement, <a class="el" href="structposition.html">position</a> &amp;pos, ushort &amp;nbCoup)</td></tr>
+<tr class="memitem:aa1f59ec06c1b7577e0425753444efe46" id="r_aa1f59ec06c1b7577e0425753444efe46"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#aa1f59ec06c1b7577e0425753444efe46">bougeJeton</a> (<a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;mat, char deplacement, <a class="el" href="structposition.html">position</a> &amp;pos, ushort &amp;nbCoup)</td></tr>
 <tr class="separator:aa1f59ec06c1b7577e0425753444efe46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3facad10e05defa48d45b46eb9ebe7e" id="r_af3facad10e05defa48d45b46eb9ebe7e"><td class="memItemLeft" align="right" valign="top">char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#af3facad10e05defa48d45b46eb9ebe7e">getch</a> ()</td></tr>
+<tr class="separator:af3facad10e05defa48d45b46eb9ebe7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb20a78f27f5e86fee264aab32ceaa15" id="r_aeb20a78f27f5e86fee264aab32ceaa15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="jeu_8h.html#aeb20a78f27f5e86fee264aab32ceaa15">ppal</a> ()</td></tr>
+<tr class="separator:aeb20a78f27f5e86fee264aab32ceaa15"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="aa1f59ec06c1b7577e0425753444efe46" name="aa1f59ec06c1b7577e0425753444efe46"></a>
@@ -129,7 +168,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void bougeJeton </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="temp_8cpp.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
           <td class="paramname"><em>mat</em>, </td>
         </tr>
         <tr>
@@ -157,16 +196,121 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<p>Fonction qui permet de bouger le joueur </p><dl class="section author"><dt>Author</dt><dd>Alain Casali </dd>
+<dd>
+Mathieu Diser </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>17-12-2026 </dd>
+<dd>
+17-12-2026 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000009">Bug:</a></b></dt><dd>Aucun </dd></dl>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="jeu_8h_aa1f59ec06c1b7577e0425753444efe46_icgraph.png" border="0" usemap="#ajeu_8h_aa1f59ec06c1b7577e0425753444efe46_icgraph" alt=""/></div>
 <map name="ajeu_8h_aa1f59ec06c1b7577e0425753444efe46_icgraph" id="ajeu_8h_aa1f59ec06c1b7577e0425753444efe46_icgraph">
 <area shape="rect" title=" " alt="" coords="207,5,301,31"/>
-<area shape="rect" href="main_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="108,5,159,31"/>
+<area shape="rect" href="jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="108,5,159,31"/>
 <area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
-<area shape="rect" href="temp_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
 <area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8c0ba949687656a43b6d9fd130ddbfd8" name="a8c0ba949687656a43b6d9fd130ddbfd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c0ba949687656a43b6d9fd130ddbfd8">&#9670;&#160;</a></span>estValide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool estValide </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>ordonnee</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>abscisse</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbLignes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned&#160;</td>
+          <td class="paramname"><em>nbColonnes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fonction qui vérifie si un élement est dans une grille (matrice ou tableau2D) </p><dl class="section author"><dt>Author</dt><dd>Alain Casali </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>03-12-2026 </dd>
+<dd>
+03-12-2026 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000006">Bug:</a></b></dt><dd>Aucun </dd></dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8h_a8c0ba949687656a43b6d9fd130ddbfd8_icgraph.png" border="0" usemap="#ajeu_8h_a8c0ba949687656a43b6d9fd130ddbfd8_icgraph" alt=""/></div>
+<map name="ajeu_8h_a8c0ba949687656a43b6d9fd130ddbfd8_icgraph" id="ajeu_8h_a8c0ba949687656a43b6d9fd130ddbfd8_icgraph">
+<area shape="rect" title=" " alt="" coords="323,5,405,31"/>
+<area shape="rect" href="jeu_8cpp.html#a635d431aab3a1e11f1e1e180da08e3a1" title=" " alt="" coords="207,5,275,31"/>
+<area shape="poly" title=" " alt="" coords="309,21,275,21,275,15,309,15"/>
+<area shape="rect" href="jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="108,5,159,31"/>
+<area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af3facad10e05defa48d45b46eb9ebe7e" name="af3facad10e05defa48d45b46eb9ebe7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3facad10e05defa48d45b46eb9ebe7e">&#9670;&#160;</a></span>getch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char getch </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Permet de lire directement l'input utilisateur </p><dl class="section author"><dt>Author</dt><dd>Alain Casali </dd>
+<dd>
+Mathieu Diser </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>17-12-2026 </dd>
+<dd>
+17-12-2026 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000010">Bug:</a></b></dt><dd>Aucun </dd></dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8h_af3facad10e05defa48d45b46eb9ebe7e_icgraph.png" border="0" usemap="#ajeu_8h_af3facad10e05defa48d45b46eb9ebe7e_icgraph" alt=""/></div>
+<map name="ajeu_8h_af3facad10e05defa48d45b46eb9ebe7e_icgraph" id="ajeu_8h_af3facad10e05defa48d45b46eb9ebe7e_icgraph">
+<area shape="rect" title=" " alt="" coords="241,31,300,56"/>
+<area shape="rect" href="intro_8cpp.html#a23e18a0bdfcff2d8d664825ded1258e6" title=" " alt="" coords="108,5,193,31"/>
+<area shape="poly" title=" " alt="" coords="227,37,193,30,194,24,228,32"/>
+<area shape="rect" href="jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="125,55,176,80"/>
+<area shape="poly" title=" " alt="" coords="228,54,177,65,176,60,227,49"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,60,56"/>
+<area shape="poly" title=" " alt="" coords="95,33,61,40,60,35,94,27"/>
+<area shape="poly" title=" " alt="" coords="111,62,59,51,61,46,112,57"/>
 </map>
 </div>
 
@@ -181,7 +325,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void initMat </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="temp_8cpp.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="type_8h.html#ae204457ea87f70dff02fa99855b711ed">matrice2D</a> &amp;&#160;</td>
           <td class="paramname"><em>mat</em>, </td>
         </tr>
         <tr>
@@ -221,16 +365,123 @@ Barre Clement </dd></dl>
 <dl class="section date"><dt>Date</dt><dd>03-12-2026 </dd>
 <dd>
 03-12-2026 </dd></dl>
-<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000001">Bug:</a></b></dt><dd>Aucun </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000008">Bug:</a></b></dt><dd>Aucun </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_cgraph.png" border="0" usemap="#ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_cgraph" alt=""/></div>
+<map name="ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_cgraph" id="ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,73,31"/>
+<area shape="rect" href="jeu_8cpp.html#a8c0ba949687656a43b6d9fd130ddbfd8" title=" " alt="" coords="121,5,204,31"/>
+<area shape="poly" title=" " alt="" coords="74,15,108,15,108,21,74,21"/>
+</map>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="jeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_icgraph.png" border="0" usemap="#ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_icgraph" alt=""/></div>
 <map name="ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_icgraph" id="ajeu_8h_a635d431aab3a1e11f1e1e180da08e3a1_icgraph">
 <area shape="rect" title=" " alt="" coords="207,5,275,31"/>
-<area shape="rect" href="main_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="108,5,159,31"/>
+<area shape="rect" href="jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15" title=" " alt="" coords="108,5,159,31"/>
 <area shape="poly" title=" " alt="" coords="193,21,159,21,159,15,193,15"/>
-<area shape="rect" href="temp_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0f0eff3a4520a4bb6c5f5fa8edf6eccd" name="a0f0eff3a4520a4bb6c5f5fa8edf6eccd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f0eff3a4520a4bb6c5f5fa8edf6eccd">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>p1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structposition.html">position</a> &amp;&#160;</td>
+          <td class="paramname"><em>p2</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fonction qui permet de comparer deux type position </p><dl class="section author"><dt>Author</dt><dd>Alain Casali </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>03-12-2026 </dd>
+<dd>
+03-12-2026 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000007">Bug:</a></b></dt><dd>Aucun </dd></dl>
+
+</div>
+</div>
+<a id="aeb20a78f27f5e86fee264aab32ceaa15" name="aeb20a78f27f5e86fee264aab32ceaa15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb20a78f27f5e86fee264aab32ceaa15">&#9670;&#160;</a></span>ppal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ppal </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fonction qui permet de lancer le jeu </p><dl class="section author"><dt>Author</dt><dd>Alain Casali </dd>
+<dd>
+Mathieu Diser </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>17-12-2026 </dd>
+<dd>
+17-12-2026 </dd></dl>
+<dl class="bug"><dt><b><a class="el" href="bug.html#_bug000011">Bug:</a></b></dt><dd>Aucun </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_cgraph.png" border="0" usemap="#ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_cgraph" alt=""/></div>
+<map name="ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_cgraph" id="ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_cgraph">
+<area shape="rect" title=" " alt="" coords="5,203,56,228"/>
+<area shape="rect" href="affichage_8cpp.html#adcf3828490cdfbb2be2fe9b8cc6ff434" title=" " alt="" coords="104,104,239,129"/>
+<area shape="poly" title=" " alt="" coords="39,201,66,170,102,138,112,133,115,137,106,143,69,174,43,204"/>
+<area shape="rect" href="jeu_8cpp.html#aa1f59ec06c1b7577e0425753444efe46" title=" " alt="" coords="124,153,219,179"/>
+<area shape="poly" title=" " alt="" coords="55,204,121,181,123,186,57,209"/>
+<area shape="rect" href="affichage_8cpp.html#a9d7e8af417b6d543da691e9c0e2f6f9f" title=" " alt="" coords="122,203,221,228"/>
+<area shape="poly" title=" " alt="" coords="56,213,108,213,108,218,56,218"/>
+<area shape="rect" href="jeu_8cpp.html#af3facad10e05defa48d45b46eb9ebe7e" title=" " alt="" coords="142,252,201,277"/>
+<area shape="poly" title=" " alt="" coords="57,221,130,248,128,253,55,226"/>
+<area shape="rect" href="jeu_8cpp.html#a635d431aab3a1e11f1e1e180da08e3a1" title=" " alt="" coords="137,301,205,327"/>
+<area shape="poly" title=" " alt="" coords="44,227,70,256,105,286,126,297,123,302,103,291,66,260,40,230"/>
+<area shape="rect" href="affichage_8cpp.html#ae241cf89d39423f89bb8e65688e4c031" title=" " alt="" coords="295,5,365,31"/>
+<area shape="poly" title=" " alt="" coords="190,102,285,40,292,35,295,40,288,44,193,106"/>
+<area shape="rect" href="constantes_8h.html#a3b7c7201ab4be745110d3efee65bfc86" title=" " alt="" coords="301,55,359,80"/>
+<area shape="poly" title=" " alt="" coords="212,101,287,78,288,83,214,107"/>
+<area shape="rect" href="constantes_8h.html#a160bba536ed3c49355d02a5fbab004d4" title=" " alt="" coords="287,104,373,129"/>
+<area shape="poly" title=" " alt="" coords="239,114,273,114,273,119,239,119"/>
+<area shape="rect" href="constantes_8h.html#a48dd28244214718f7e20ef7d4eeb1c4f" title=" " alt="" coords="297,153,363,179"/>
+<area shape="poly" title=" " alt="" coords="214,127,284,149,282,154,212,132"/>
+<area shape="rect" href="constantes_8h.html#a09f6c1f86e524c491f0b16360acdc155" title=" " alt="" coords="295,203,365,228"/>
+<area shape="poly" title=" " alt="" coords="217,127,240,138,256,151,265,163,288,188,295,193,292,197,285,192,261,166,252,155,237,143,215,132"/>
+<area shape="rect" href="jeu_8cpp.html#a8c0ba949687656a43b6d9fd130ddbfd8" title=" " alt="" coords="289,301,371,327"/>
+<area shape="poly" title=" " alt="" coords="205,311,274,311,274,317,205,317"/>
+</map>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="jeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_icgraph.png" border="0" usemap="#ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_icgraph" alt=""/></div>
+<map name="ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_icgraph" id="ajeu_8h_aeb20a78f27f5e86fee264aab32ceaa15_icgraph">
+<area shape="rect" title=" " alt="" coords="108,5,159,31"/>
+<area shape="rect" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
 <area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
 </map>
 </div>

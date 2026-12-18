@@ -1,0 +1,7 @@
+<map id="/amuhome/b26004705/R1.01/Sae101/labyrinthe.h" name="/amuhome/b26004705/R1.01/Sae101/labyrinthe.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,203,45"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="16,93,96,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,47,73,83,68,80,90,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="121,93,183,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,44,140,80,135,83,113,47"/>
+</map>

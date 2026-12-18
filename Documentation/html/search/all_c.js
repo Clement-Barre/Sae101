@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['temp_2ecpp_0',['temp.cpp',['../temp_8cpp.html',1,'']]],
-  ['type_2eh_1',['type.h',['../type_8h.html',1,'']]]
+  ['position_0',['position',['../structposition.html',1,'']]],
+  ['ppal_1',['ppal',['../jeu_8cpp.html#aeb20a78f27f5e86fee264aab32ceaa15',1,'ppal():&#160;jeu.cpp'],['../jeu_8h.html#aeb20a78f27f5e86fee264aab32ceaa15',1,'ppal():&#160;jeu.cpp']]]
 ];

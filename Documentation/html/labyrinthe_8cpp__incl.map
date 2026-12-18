@@ -2,4 +2,10 @@
 <area shape="rect" id="Node000001" title=" " alt="" coords="5,5,217,45"/>
 <area shape="rect" id="Node000002" href="$labyrinthe_8h.html" title=" " alt="" coords="61,93,161,119"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,46,114,79,109,79,109,46"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="23,167,103,192"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="89,47,68,68,52,94,49,109,49,124,56,153,50,154,44,125,44,108,48,92,64,65,85,44"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="148,167,211,192"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="138,44,159,65,176,92,184,123,185,153,179,153,179,124,172,94,155,68,134,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="106,121,81,157,76,154,101,118"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="124,117,161,155,157,158,121,121"/>
 </map>

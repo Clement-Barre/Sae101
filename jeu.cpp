@@ -107,21 +107,23 @@ char getch() {
 }
 
 void ppal(){
-
     matrice2D mat;
     position positionJoueur;
     position posDrapeau;
-    unsigned nbligne;
-    unsigned nbColumn;
+    unsigned nbligne = 0;
+    unsigned nbColumn = 0;
     ushort nbCoup = 0;
     char touche;
 
-    cout << "Cb de lignes ?" << endl;
-    cin >> nbligne;
-    cout << "Cb de colonnes ?" << endl;
-    cin >> nbColumn;
-    if (nbligne%2 == 0) {nbligne += 1;};
-    if (nbColumn%2 == 0) {nbColumn -= 1;};
+    while (nbligne < 5 || nbligne > 45) {
+        cout << "Cb de lignes ? (minimum 5 et maximum 45)" << endl;
+        cin >> nbligne;
+        if (nbligne%2 == 0) {nbligne += 1;};
+    } while (nbColumn < 5 || nbColumn > 85) {
+        cout << "Cb de colonnes ? (minimum 5 et maximum 85)" << endl;
+        cin >> nbColumn;
+        if (nbColumn%2 == 0) {nbColumn += 1;};
+    }
     cin.ignore();   // enlève le '\n' resté après la saisie du nombre
 
     initMat(mat, nbligne, nbColumn, positionJoueur, posDrapeau);
