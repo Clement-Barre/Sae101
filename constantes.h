@@ -19,6 +19,10 @@ const char kSymboleJoueur1 = 'X';
 const char kSymboleArrivee = 'O';
 const char kVide           = ' ';
 const char kMur            = '#';
+const char kHaut           = 'z';
+const char kBas            = 's';
+const char kGauche         = 'q';
+const char kDroite         = 'd';
 
 const Lettre K = {
     R"( _  __ )",

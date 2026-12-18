@@ -70,23 +70,23 @@ char ignoreCaps(char deplacement) {
 }
 
 void bougeJeton(matrice2D & mat, char deplacement, position & pos, ushort & nbCoup) {
-    if (mat.empty() || mat[0].empty()) { // évite un crash si case vide
+    if (mat.empty() || mat[0].empty()) {                                // Evite un crash si case vide
         return;
     }
 
     const char cmd = ignoreCaps(deplacement);
     position cible = pos;
 
-    if (cmd == 'q' && cible.abscisse > 0) {                      // gauche
+    if (cmd == kGauche && cible.abscisse > 0) {                         // gauche
         --cible.abscisse;
     }
-    else if (cmd == 'd' && cible.abscisse < mat[0].size() - 1) { // droite
+    else if (cmd == kDroite && cible.abscisse < mat[0].size() - 1) {    // droite
         ++cible.abscisse;
     }
-    else if (cmd == 'z' && cible.ordonnee > 0) {                 // haut
+    else if (cmd == kHaut && cible.ordonnee > 0) {                      // haut
         --cible.ordonnee;
     }
-    else if (cmd == 's' && cible.ordonnee < mat.size() - 1) {    // bas
+    else if (cmd == kBas && cible.ordonnee < mat.size() - 1) {          // bas
         ++cible.ordonnee;
     }
 
